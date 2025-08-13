@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>My Hobby - Reading Books</title>
+  </head>
+  <body class="light">
+    <div class="message" id="messageBox">Hello!</div>
+
+    <header>
+      <h1>My Hobby: Reading Books</h1>
+      <p>Books take you to places you've never been.</p>
+      <button class="theme-toggle" onclick="changeTheme()">
+        Switch to Dark Theme
+      </button>
+    </header>
+
+    <div class="stats">
+      <div class="stat-box" onclick="addBook()">
+        <div class="stat-number" id="booksCount">25</div>
+        <div class="stat-label">Books Read</div>
+      </div>
+
+      <div class="stat-box" onclick="addHours()">
+        <div class="stat-number" id="hoursCount">150</div>
+        <div class="stat-label">Hours Reading</div>
+      </div>
+
+      <div class="stat-box" onclick="addDay()">
+        <div class="stat-number" id="streakCount">7</div>
+        <div class="stat-label">Day Streak</div>
+      </div>
+    </div>
+
+    <div class="progress-section">
+      <h3>Reading Goal Progress</h3>
+      <button onclick="updateProgress()">Update Progress</button>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressBar"></div>
+      </div>
+      <p id="progressText">0% Complete</p>
+    </div>
+
+    <div class="quote-box" onclick="changeQuote()">
+      <div class="quote-text" id="currentQuote">
+        "A reader lives a thousand lives before he dies..."
+      </div>
+      <div class="quote-author" id="currentAuthor">- George R.R. Martin</div>
+      <p style="font-size: 0.9rem; margin-top: 1rem; opacity: 0.7">
+        Click to change quote
+      </p>
+    </div>
+
+    <div class="counter-section">
+      <h3>Book Reading Counter</h3>
+      <div class="counter-display" id="counter">0</div>
+      <button class="counter-button" onclick="addOne()">+1 Page Read</button>
+      <button class="counter-button" onclick="addTen()">+10 Pages Read</button>
+      <button class="counter-button" onclick="resetCounter()">Reset</button>
+    </div>
+
+    <section class="book-grid">
+      <div class="book-card" onclick="showBookInfo('The Joy of Reading')">
+        <img
+          src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f"
+          alt="Book 1" />
+        <h3>The Joy of Reading</h3>
+      </div>
+      <div class="book-card" onclick="showBookInfo('Adventure Stories')">
+        <img
+          src="https://images.unsplash.com/photo-1512820790803-83ca734da794"
+          alt="Book 2" />
+        <h3>Adventure Stories</h3>
+      </div>
+      <div class="book-card" onclick="showBookInfo('Fantasy Worlds')">
+        <img
+          src="https://static1.srcdn.com/wordpress/wp-content/uploads/2024/07/books-that-perfectly-blend-fantasy-and-romance.jpg?q=70&fit=crop&w=1100&h=618&dpr=1"
+          alt="Book 3" />
+        <h3>Fantasy Worlds</h3>
+      </div>
+      <div class="book-card" onclick="showBookInfo('Knowledge & Growth')">
+        <img
+          src="https://www.ft.com/__origami/service/image/v2/images/raw/ftcms%3Aed1f2229-150e-4faf-b242-b9cdefaf26c7?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1"
+          alt="Book 4" />
+        <h3>Knowledge & Growth</h3>
+      </div>
+    </section>
+
+    <footer>
+      <p>Created by Tasie © 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
